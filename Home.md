@@ -1,1 +1,1 @@
-Goals
+[ASA Stats Goals](Goals)
